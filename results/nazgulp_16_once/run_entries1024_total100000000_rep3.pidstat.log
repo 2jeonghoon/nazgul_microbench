@@ -1,0 +1,32 @@
+Linux 6.10.8nazgul+ (bb1) 	02/02/2026 	_x86_64_	(32 CPU)
+
+# Time        UID      TGID       TID    %usr %system  %guest   %wait    %CPU   CPU  Command
+11:13:50 PM     0      2488         -   82.00   54.00    0.00    0.00  136.00     0  tick_submit_bat
+11:13:50 PM     0         -      2488  101.00    0.00    0.00    0.00  101.00     0  |__tick_submit_bat
+11:13:50 PM     0         -      2489    0.00   35.00    0.00   65.00   35.00     2  |__iou-sqp-2488
+
+# Time        UID      TGID       TID    %usr %system  %guest   %wait    %CPU   CPU  Command
+11:13:51 PM     0      2488         -   82.00   51.00    0.00    0.00  133.00     0  tick_submit_bat
+11:13:51 PM     0         -      2488  100.00    0.00    0.00    0.00  100.00     0  |__tick_submit_bat
+11:13:51 PM     0         -      2489    0.00   34.00    0.00   65.00   34.00     2  |__iou-sqp-2488
+
+# Time        UID      TGID       TID    %usr %system  %guest   %wait    %CPU   CPU  Command
+11:13:52 PM     0      2488         -   84.00   49.00    0.00    0.00  133.00     0  tick_submit_bat
+11:13:52 PM     0         -      2488  100.00    0.00    0.00    0.00  100.00     0  |__tick_submit_bat
+11:13:52 PM     0         -      2489    0.00   33.00    0.00   63.00   33.00     2  |__iou-sqp-2488
+
+# Time        UID      TGID       TID    %usr %system  %guest   %wait    %CPU   CPU  Command
+11:13:53 PM     0      2488         -   86.00   48.00    0.00    0.00  134.00     0  tick_submit_bat
+11:13:53 PM     0         -      2488  100.00    0.00    0.00    0.00  100.00     0  |__tick_submit_bat
+11:13:53 PM     0         -      2489    0.00   33.00    0.00   63.00   33.00     2  |__iou-sqp-2488
+
+# Time        UID      TGID       TID    %usr %system  %guest   %wait    %CPU   CPU  Command
+11:13:54 PM     0      2488         -   98.00   82.00    0.00    0.00  180.00     0  tick_submit_bat
+11:13:54 PM     0         -      2488   99.00    0.00    0.00    0.00   99.00     0  |__tick_submit_bat
+11:13:54 PM     0         -      2489    0.00   81.00    0.00   18.00   81.00     2  |__iou-sqp-2488
+
+# Time        UID      TGID       TID    %usr %system  %guest   %wait    %CPU   CPU  Command
+11:13:55 PM     0      2488         -  102.00   98.00    0.00    0.00  200.00     0  tick_submit_bat
+11:13:55 PM     0         -      2488  100.00    0.00    0.00    0.00  100.00     0  |__tick_submit_bat
+11:13:55 PM     0         -      2489    0.00  100.00    0.00    0.00  100.00     2  |__iou-sqp-2488
+

@@ -1,0 +1,17 @@
+Linux 6.10.8 (bb1) 	02/02/2026 	_x86_64_	(32 CPU)
+
+# Time        UID      TGID       TID    %usr %system  %guest   %wait    %CPU   CPU  Command
+04:16:55 PM     0      3970         -  100.00  100.00    0.00    0.00  200.00     0  tick_submit_bat
+04:16:55 PM     0         -      3970  100.00    0.00    0.00    0.00  100.00     0  |__tick_submit_bat
+04:16:55 PM     0         -      3971    0.00  100.00    0.00    0.00  100.00     2  |__iou-sqp-3970
+
+# Time        UID      TGID       TID    %usr %system  %guest   %wait    %CPU   CPU  Command
+04:16:56 PM     0      3970         -  100.00  100.00    0.00    0.00  200.00     0  tick_submit_bat
+04:16:56 PM     0         -      3970  100.00    0.00    0.00    0.00  100.00     0  |__tick_submit_bat
+04:16:56 PM     0         -      3971    0.00  100.00    0.00    0.00  100.00     2  |__iou-sqp-3970
+
+# Time        UID      TGID       TID    %usr %system  %guest   %wait    %CPU   CPU  Command
+04:16:57 PM     0      3970         -  100.00  100.00    0.00    0.00  200.00     0  tick_submit_bat
+04:16:57 PM     0         -      3970  100.00    0.00    0.00    0.00  100.00     0  |__tick_submit_bat
+04:16:57 PM     0         -      3971    0.00  100.00    0.00    0.00  100.00     2  |__iou-sqp-3970
+

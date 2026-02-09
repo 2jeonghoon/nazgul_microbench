@@ -1,0 +1,77 @@
+Linux 6.10.8nazgul+ (bb1) 	02/02/2026 	_x86_64_	(32 CPU)
+
+# Time        UID      TGID       TID    %usr %system  %guest   %wait    %CPU   CPU  Command
+04:39:36 PM     0      3050         -  100.00  100.00    0.00    0.00  200.00     0  tick_submit_bat
+04:39:36 PM     0         -      3050  100.00    0.00    0.00    0.00  100.00     0  |__tick_submit_bat
+04:39:36 PM     0         -      3051    0.00  100.00    0.00    0.00  100.00     2  |__iou-sqp-3050
+
+# Time        UID      TGID       TID    %usr %system  %guest   %wait    %CPU   CPU  Command
+04:39:37 PM     0      3050         -  100.00  100.00    0.00    0.00  200.00     0  tick_submit_bat
+04:39:37 PM     0         -      3050   99.00    0.00    0.00    0.00   99.00     0  |__tick_submit_bat
+04:39:37 PM     0         -      3051    0.00  100.00    0.00    0.00  100.00     2  |__iou-sqp-3050
+
+# Time        UID      TGID       TID    %usr %system  %guest   %wait    %CPU   CPU  Command
+04:39:38 PM     0      3050         -  100.00  100.00    0.00    0.00  200.00     0  tick_submit_bat
+04:39:38 PM     0         -      3050  100.00    0.00    0.00    0.00  100.00     0  |__tick_submit_bat
+04:39:38 PM     0         -      3051    0.00  100.00    0.00    0.00  100.00     2  |__iou-sqp-3050
+
+# Time        UID      TGID       TID    %usr %system  %guest   %wait    %CPU   CPU  Command
+04:39:39 PM     0      3050         -  100.00  100.00    0.00    0.00  200.00     0  tick_submit_bat
+04:39:39 PM     0         -      3050  100.00    0.00    0.00    0.00  100.00     0  |__tick_submit_bat
+04:39:39 PM     0         -      3051    0.00  100.00    0.00    0.00  100.00     2  |__iou-sqp-3050
+
+# Time        UID      TGID       TID    %usr %system  %guest   %wait    %CPU   CPU  Command
+04:39:40 PM     0      3050         -  100.00  100.00    0.00    0.00  200.00     0  tick_submit_bat
+04:39:40 PM     0         -      3050  100.00    0.00    0.00    0.00  100.00     0  |__tick_submit_bat
+04:39:40 PM     0         -      3051    0.00  100.00    0.00    0.00  100.00     2  |__iou-sqp-3050
+
+# Time        UID      TGID       TID    %usr %system  %guest   %wait    %CPU   CPU  Command
+04:39:41 PM     0      3050         -   99.00  100.00    0.00    0.00  199.00     0  tick_submit_bat
+04:39:41 PM     0         -      3050  100.00    0.00    0.00    0.00  100.00     0  |__tick_submit_bat
+04:39:41 PM     0         -      3051    0.00  100.00    0.00    0.00  100.00     2  |__iou-sqp-3050
+
+# Time        UID      TGID       TID    %usr %system  %guest   %wait    %CPU   CPU  Command
+04:39:42 PM     0      3050         -  100.00  100.00    0.00    0.00  200.00     0  tick_submit_bat
+04:39:42 PM     0         -      3050  100.00    0.00    0.00    0.00  100.00     0  |__tick_submit_bat
+04:39:42 PM     0         -      3051    0.00  100.00    0.00    0.00  100.00     2  |__iou-sqp-3050
+
+# Time        UID      TGID       TID    %usr %system  %guest   %wait    %CPU   CPU  Command
+04:39:43 PM     0      3050         -  100.00  100.00    0.00    0.00  200.00     0  tick_submit_bat
+04:39:43 PM     0         -      3050  100.00    0.00    0.00    0.00  100.00     0  |__tick_submit_bat
+04:39:43 PM     0         -      3051    0.00  100.00    0.00    0.00  100.00     2  |__iou-sqp-3050
+
+# Time        UID      TGID       TID    %usr %system  %guest   %wait    %CPU   CPU  Command
+04:39:44 PM     0      3050         -  100.00  100.00    0.00    0.00  200.00     0  tick_submit_bat
+04:39:44 PM     0         -      3050  100.00    0.00    0.00    0.00  100.00     0  |__tick_submit_bat
+04:39:44 PM     0         -      3051    0.00  100.00    0.00    0.00  100.00     2  |__iou-sqp-3050
+
+# Time        UID      TGID       TID    %usr %system  %guest   %wait    %CPU   CPU  Command
+04:39:45 PM     0      3050         -  100.00  100.00    0.00    0.00  200.00     0  tick_submit_bat
+04:39:45 PM     0         -      3050  100.00    0.00    0.00    0.00  100.00     0  |__tick_submit_bat
+04:39:45 PM     0         -      3051    0.00  100.00    0.00    0.00  100.00     2  |__iou-sqp-3050
+
+# Time        UID      TGID       TID    %usr %system  %guest   %wait    %CPU   CPU  Command
+04:39:46 PM     0      3050         -  100.00  100.00    0.00    0.00  200.00     0  tick_submit_bat
+04:39:46 PM     0         -      3050  100.00    0.00    0.00    0.00  100.00     0  |__tick_submit_bat
+04:39:46 PM     0         -      3051    0.00  100.00    0.00    0.00  100.00     2  |__iou-sqp-3050
+
+# Time        UID      TGID       TID    %usr %system  %guest   %wait    %CPU   CPU  Command
+04:39:47 PM     0      3050         -  100.00   99.00    0.00    0.00  199.00     0  tick_submit_bat
+04:39:47 PM     0         -      3050  100.00    0.00    0.00    0.00  100.00     0  |__tick_submit_bat
+04:39:47 PM     0         -      3051    0.00  100.00    0.00    0.00  100.00     2  |__iou-sqp-3050
+
+# Time        UID      TGID       TID    %usr %system  %guest   %wait    %CPU   CPU  Command
+04:39:48 PM     0      3050         -  100.00  100.00    0.00    0.00  200.00     0  tick_submit_bat
+04:39:48 PM     0         -      3050  100.00    0.00    0.00    0.00  100.00     0  |__tick_submit_bat
+04:39:48 PM     0         -      3051    0.00  100.00    0.00    0.00  100.00     2  |__iou-sqp-3050
+
+# Time        UID      TGID       TID    %usr %system  %guest   %wait    %CPU   CPU  Command
+04:39:49 PM     0      3050         -  100.00  100.00    0.00    0.00  200.00     0  tick_submit_bat
+04:39:49 PM     0         -      3050  100.00    0.00    0.00    0.00  100.00     0  |__tick_submit_bat
+04:39:49 PM     0         -      3051    0.00  100.00    0.00    0.00  100.00     2  |__iou-sqp-3050
+
+# Time        UID      TGID       TID    %usr %system  %guest   %wait    %CPU   CPU  Command
+04:39:50 PM     0      3050         -  100.00  100.00    0.00    0.00  200.00     0  tick_submit_bat
+04:39:50 PM     0         -      3050  100.00    0.00    0.00    0.00  100.00     0  |__tick_submit_bat
+04:39:50 PM     0         -      3051    0.00  100.00    0.00    0.00  100.00     2  |__iou-sqp-3050
+

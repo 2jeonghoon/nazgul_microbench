@@ -1,0 +1,32 @@
+Linux 6.10.8 (bb1) 	02/02/2026 	_x86_64_	(32 CPU)
+
+# Time        UID      TGID       TID    %usr %system  %guest   %wait    %CPU   CPU  Command
+04:13:44 PM     0      3762         -   99.01   99.01    0.00    0.00  198.02     0  tick_submit_bat
+04:13:44 PM     0         -      3762  100.00    0.00    0.00    0.00  100.00     0  |__tick_submit_bat
+04:13:44 PM     0         -      3763    0.00   99.01    0.00    0.00   99.01     2  |__iou-sqp-3762
+
+# Time        UID      TGID       TID    %usr %system  %guest   %wait    %CPU   CPU  Command
+04:13:45 PM     0      3762         -  100.00  100.00    0.00    0.00  200.00     0  tick_submit_bat
+04:13:45 PM     0         -      3762  100.00    0.00    0.00    0.00  100.00     0  |__tick_submit_bat
+04:13:45 PM     0         -      3763    0.00  100.00    0.00    0.00  100.00     2  |__iou-sqp-3762
+
+# Time        UID      TGID       TID    %usr %system  %guest   %wait    %CPU   CPU  Command
+04:13:46 PM     0      3762         -  100.00  100.00    0.00    0.00  200.00     0  tick_submit_bat
+04:13:46 PM     0         -      3762  100.00    0.00    0.00    0.00  100.00     0  |__tick_submit_bat
+04:13:46 PM     0         -      3763    0.00  100.00    0.00    0.00  100.00     2  |__iou-sqp-3762
+
+# Time        UID      TGID       TID    %usr %system  %guest   %wait    %CPU   CPU  Command
+04:13:47 PM     0      3762         -  100.00  100.00    0.00    0.00  200.00     0  tick_submit_bat
+04:13:47 PM     0         -      3762  100.00    0.00    0.00    0.00  100.00     0  |__tick_submit_bat
+04:13:47 PM     0         -      3763    0.00   99.00    0.00    0.00   99.00     2  |__iou-sqp-3762
+
+# Time        UID      TGID       TID    %usr %system  %guest   %wait    %CPU   CPU  Command
+04:13:48 PM     0      3762         -  100.00  100.00    0.00    0.00  200.00     0  tick_submit_bat
+04:13:48 PM     0         -      3762  100.00    0.00    0.00    0.00  100.00     0  |__tick_submit_bat
+04:13:48 PM     0         -      3763    0.00  100.00    0.00    0.00  100.00     2  |__iou-sqp-3762
+
+# Time        UID      TGID       TID    %usr %system  %guest   %wait    %CPU   CPU  Command
+04:13:49 PM     0      3762         -  100.00  100.00    0.00    0.00  200.00     0  tick_submit_bat
+04:13:49 PM     0         -      3762   99.00    0.00    0.00    0.00   99.00     0  |__tick_submit_bat
+04:13:49 PM     0         -      3763    0.00  100.00    0.00    0.00  100.00     2  |__iou-sqp-3762
+

@@ -1,0 +1,27 @@
+Linux 6.10.8nazgul+ (bb1) 	02/02/2026 	_x86_64_	(32 CPU)
+
+# Time        UID      TGID       TID    %usr %system  %guest   %wait    %CPU   CPU  Command
+04:45:04 PM     0      3423         -  100.00  100.00    0.00    0.00  200.00     0  tick_submit_bat
+04:45:04 PM     0         -      3423  100.00    0.00    0.00    0.00  100.00     0  |__tick_submit_bat
+04:45:04 PM     0         -      3424    0.00  100.00    0.00    0.00  100.00     2  |__iou-sqp-3423
+
+# Time        UID      TGID       TID    %usr %system  %guest   %wait    %CPU   CPU  Command
+04:45:05 PM     0      3423         -  100.00  100.00    0.00    0.00  200.00     0  tick_submit_bat
+04:45:05 PM     0         -      3423  100.00    0.00    0.00    0.00  100.00     0  |__tick_submit_bat
+04:45:05 PM     0         -      3424    0.00  100.00    0.00    0.00  100.00     2  |__iou-sqp-3423
+
+# Time        UID      TGID       TID    %usr %system  %guest   %wait    %CPU   CPU  Command
+04:45:06 PM     0      3423         -  100.00  100.00    0.00    0.00  200.00     0  tick_submit_bat
+04:45:06 PM     0         -      3423  100.00    0.00    0.00    0.00  100.00     0  |__tick_submit_bat
+04:45:06 PM     0         -      3424    0.00   99.00    0.00    0.00   99.00     2  |__iou-sqp-3423
+
+# Time        UID      TGID       TID    %usr %system  %guest   %wait    %CPU   CPU  Command
+04:45:07 PM     0      3423         -  100.00  100.00    0.00    0.00  200.00     0  tick_submit_bat
+04:45:07 PM     0         -      3423  100.00    0.00    0.00    0.00  100.00     0  |__tick_submit_bat
+04:45:07 PM     0         -      3424    0.00  100.00    0.00    0.00  100.00     2  |__iou-sqp-3423
+
+# Time        UID      TGID       TID    %usr %system  %guest   %wait    %CPU   CPU  Command
+04:45:08 PM     0      3423         -  100.00  100.00    0.00    0.00  200.00     0  tick_submit_bat
+04:45:08 PM     0         -      3423  100.00    0.00    0.00    0.00  100.00     0  |__tick_submit_bat
+04:45:08 PM     0         -      3424    0.00  100.00    0.00    0.00  100.00     2  |__iou-sqp-3423
+

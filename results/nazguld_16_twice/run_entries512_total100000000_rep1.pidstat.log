@@ -1,0 +1,52 @@
+Linux 6.10.8nazgul+ (bb1) 	02/02/2026 	_x86_64_	(32 CPU)
+
+# Time        UID      TGID       TID    %usr %system  %guest   %wait    %CPU   CPU  Command
+04:40:27 PM     0      3102         -  100.00  100.00    0.00    0.00  200.00     0  tick_submit_bat
+04:40:27 PM     0         -      3102  100.00    0.00    0.00    0.00  100.00     0  |__tick_submit_bat
+04:40:27 PM     0         -      3103    0.00  100.00    0.00    0.00  100.00     2  |__iou-sqp-3102
+
+# Time        UID      TGID       TID    %usr %system  %guest   %wait    %CPU   CPU  Command
+04:40:28 PM     0      3102         -  100.00  100.00    0.00    0.00  200.00     0  tick_submit_bat
+04:40:28 PM     0         -      3102  100.00    0.00    0.00    0.00  100.00     0  |__tick_submit_bat
+04:40:28 PM     0         -      3103    0.00  100.00    0.00    0.00  100.00     2  |__iou-sqp-3102
+
+# Time        UID      TGID       TID    %usr %system  %guest   %wait    %CPU   CPU  Command
+04:40:29 PM     0      3102         -  100.00  100.00    0.00    0.00  200.00     0  tick_submit_bat
+04:40:29 PM     0         -      3102  100.00    0.00    0.00    0.00  100.00     0  |__tick_submit_bat
+04:40:29 PM     0         -      3103    0.00  100.00    0.00    0.00  100.00     2  |__iou-sqp-3102
+
+# Time        UID      TGID       TID    %usr %system  %guest   %wait    %CPU   CPU  Command
+04:40:30 PM     0      3102         -  100.00  100.00    0.00    0.00  200.00     0  tick_submit_bat
+04:40:30 PM     0         -      3102  100.00    0.00    0.00    0.00  100.00     0  |__tick_submit_bat
+04:40:30 PM     0         -      3103    0.00  100.00    0.00    0.00  100.00     2  |__iou-sqp-3102
+
+# Time        UID      TGID       TID    %usr %system  %guest   %wait    %CPU   CPU  Command
+04:40:31 PM     0      3102         -  100.00  100.00    0.00    0.00  200.00     0  tick_submit_bat
+04:40:31 PM     0         -      3102  100.00    0.00    0.00    0.00  100.00     0  |__tick_submit_bat
+04:40:31 PM     0         -      3103    0.00  100.00    0.00    0.00  100.00     2  |__iou-sqp-3102
+
+# Time        UID      TGID       TID    %usr %system  %guest   %wait    %CPU   CPU  Command
+04:40:32 PM     0      3102         -   99.00  100.00    0.00    0.00  199.00     0  tick_submit_bat
+04:40:32 PM     0         -      3102  100.00    0.00    0.00    0.00  100.00     0  |__tick_submit_bat
+04:40:32 PM     0         -      3103    0.00  100.00    0.00    0.00  100.00     2  |__iou-sqp-3102
+
+# Time        UID      TGID       TID    %usr %system  %guest   %wait    %CPU   CPU  Command
+04:40:33 PM     0      3102         -  100.00  100.00    0.00    0.00  200.00     0  tick_submit_bat
+04:40:33 PM     0         -      3102  100.00    0.00    0.00    0.00  100.00     0  |__tick_submit_bat
+04:40:33 PM     0         -      3103    0.00  100.00    0.00    0.00  100.00     2  |__iou-sqp-3102
+
+# Time        UID      TGID       TID    %usr %system  %guest   %wait    %CPU   CPU  Command
+04:40:34 PM     0      3102         -  100.00  100.00    0.00    0.00  200.00     0  tick_submit_bat
+04:40:34 PM     0         -      3102  100.00    0.00    0.00    0.00  100.00     0  |__tick_submit_bat
+04:40:34 PM     0         -      3103    0.00  100.00    0.00    0.00  100.00     2  |__iou-sqp-3102
+
+# Time        UID      TGID       TID    %usr %system  %guest   %wait    %CPU   CPU  Command
+04:40:35 PM     0      3102         -  100.00  100.00    0.00    0.00  200.00     0  tick_submit_bat
+04:40:35 PM     0         -      3102  100.00    0.00    0.00    0.00  100.00     0  |__tick_submit_bat
+04:40:35 PM     0         -      3103    0.00  100.00    0.00    0.00  100.00     2  |__iou-sqp-3102
+
+# Time        UID      TGID       TID    %usr %system  %guest   %wait    %CPU   CPU  Command
+04:40:36 PM     0      3102         -  100.00  100.00    0.00    0.00  200.00     0  tick_submit_bat
+04:40:36 PM     0         -      3102  100.00    0.00    0.00    0.00  100.00     0  |__tick_submit_bat
+04:40:36 PM     0         -      3103    0.00  100.00    0.00    0.00  100.00     2  |__iou-sqp-3102
+

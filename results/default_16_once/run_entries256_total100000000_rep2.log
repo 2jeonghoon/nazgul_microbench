@@ -1,0 +1,95 @@
+=== STDOUT ===
+==== io_uring_queue_init_params ====
+	 __sys_io_uring_setup: fd=3
+	!IORING_SETUP_NO_MMAP
+		====io_uring_queue_mmap ====
+		==== io_uring_mmap ====
+		p->sq_off.array: 0
+		p->cq_off.cqes: 64
+		fd: 3
+		IORING_OFF_SQ_RING: 0
+		cq->ring_sz:32832, sq->ring_sz:1024 (3)
+		cq->ring_sz:32832, sq->ring_sz:32832(3)
+		sq->ring_ptr=__sys_mmap(0, 32832, PROT_READ | PROT_WRITE, MAP_SHARED | MAP_POPULATE, 3, 0
+		IORING_FEAT_SINGLE_MMAP, cq->ring_ptr = sq->ring_ptr:(nil) = 0x7fd9b5013000 (3)
+		sq->sqes=__sys_mmap(0, 64 * 256, PROT_READ | PROT_WRITE, MAP_SHARED | MAP_POPULATE, 3, 268435456
+		sq->sqes:0x7fd9b500f000 (3)
+	==== ssssstart io_uring_setup_ring_pointers ====
+	==== finish io_uring_setup_ring_pointers ====
+entries=256 total_ops=100000000 flags=0x1000e sqpoll_cpu=2
+submit_rate interval=0.100000 sec, submitted_delta=2450192, submit_rate=24501915.10 sqe/s, submitted_total=2450192, completed=2449936
+submit_rate_csv,interval_sec,submitted_delta,submit_rate_sqe_s,submitted_total,completed
+submit_rate_csv,0.100000,2450192,24501915.10,2450192,2449936
+submit_rate interval=0.100000 sec, submitted_delta=2878624, submit_rate=28786236.26 sqe/s, submitted_total=5328816, completed=5328560
+submit_rate_csv,0.100000,2878624,28786236.26,5328816,5328560
+submit_rate interval=0.100000 sec, submitted_delta=2879296, submit_rate=28792952.51 sqe/s, submitted_total=8208112, completed=8207856
+submit_rate_csv,0.100000,2879296,28792952.51,8208112,8207856
+submit_rate interval=0.100000 sec, submitted_delta=2884864, submit_rate=28848640.00 sqe/s, submitted_total=11092976, completed=11092720
+submit_rate_csv,0.100000,2884864,28848640.00,11092976,11092720
+submit_rate interval=0.100000 sec, submitted_delta=2886464, submit_rate=28864634.80 sqe/s, submitted_total=13979440, completed=13979184
+submit_rate_csv,0.100000,2886464,28864634.80,13979440,13979184
+submit_rate interval=0.100000 sec, submitted_delta=2882624, submit_rate=28826235.68 sqe/s, submitted_total=16862064, completed=16861920
+submit_rate_csv,0.100000,2882624,28826235.68,16862064,16861920
+submit_rate interval=0.100000 sec, submitted_delta=2881328, submit_rate=28813266.46 sqe/s, submitted_total=19743392, completed=19743152
+submit_rate_csv,0.100000,2881328,28813266.46,19743392,19743152
+submit_rate interval=0.100000 sec, submitted_delta=2866032, submit_rate=28660283.60 sqe/s, submitted_total=22609424, completed=22609264
+submit_rate_csv,0.100000,2866032,28660283.60,22609424,22609264
+submit_rate interval=0.100000 sec, submitted_delta=2878592, submit_rate=28785883.15 sqe/s, submitted_total=25488016, completed=25487872
+submit_rate_csv,0.100000,2878592,28785883.15,25488016,25487872
+submit_rate interval=0.100000 sec, submitted_delta=2844192, submit_rate=28441914.60 sqe/s, submitted_total=28332208, completed=28331952
+submit_rate_csv,0.100000,2844192,28441914.60,28332208,28331952
+submit_rate interval=0.100000 sec, submitted_delta=2852960, submit_rate=28529592.87 sqe/s, submitted_total=31185168, completed=31184912
+submit_rate_csv,0.100000,2852960,28529592.87,31185168,31184912
+submit_rate interval=0.100000 sec, submitted_delta=2879392, submit_rate=28793915.39 sqe/s, submitted_total=34064560, completed=34064448
+submit_rate_csv,0.100000,2879392,28793915.39,34064560,34064448
+submit_rate interval=0.100000 sec, submitted_delta=2887344, submit_rate=28873436.25 sqe/s, submitted_total=36951904, completed=36951648
+submit_rate_csv,0.100000,2887344,28873436.25,36951904,36951648
+submit_rate interval=0.100000 sec, submitted_delta=2884976, submit_rate=28849756.25 sqe/s, submitted_total=39836880, completed=39836624
+submit_rate_csv,0.100000,2884976,28849756.25,39836880,39836624
+submit_rate interval=0.100000 sec, submitted_delta=2885632, submit_rate=28856314.23 sqe/s, submitted_total=42722512, completed=42722416
+submit_rate_csv,0.100000,2885632,28856314.23,42722512,42722416
+submit_rate interval=0.100000 sec, submitted_delta=2870048, submit_rate=28700416.29 sqe/s, submitted_total=45592560, completed=45592496
+submit_rate_csv,0.100000,2870048,28700416.29,45592560,45592496
+submit_rate interval=0.100000 sec, submitted_delta=2885024, submit_rate=28850235.10 sqe/s, submitted_total=48477584, completed=48477328
+submit_rate_csv,0.100000,2885024,28850235.10,48477584,48477328
+submit_rate interval=0.100000 sec, submitted_delta=2882384, submit_rate=28823833.95 sqe/s, submitted_total=51359968, completed=51359712
+submit_rate_csv,0.100000,2882384,28823833.95,51359968,51359712
+submit_rate interval=0.100000 sec, submitted_delta=2792112, submit_rate=27921117.21 sqe/s, submitted_total=54152080, completed=54151824
+submit_rate_csv,0.100000,2792112,27921117.21,54152080,54151824
+submit_rate interval=0.100000 sec, submitted_delta=2785568, submit_rate=27855662.45 sqe/s, submitted_total=56937648, completed=56937440
+submit_rate_csv,0.100000,2785568,27855662.45,56937648,56937440
+submit_rate interval=0.100000 sec, submitted_delta=2875984, submit_rate=28759833.10 sqe/s, submitted_total=59813632, completed=59813376
+submit_rate_csv,0.100000,2875984,28759833.10,59813632,59813376
+submit_rate interval=0.100000 sec, submitted_delta=2762960, submit_rate=27629553.03 sqe/s, submitted_total=62576592, completed=62576496
+submit_rate_csv,0.100000,2762960,27629553.03,62576592,62576496
+submit_rate interval=0.100000 sec, submitted_delta=2809120, submit_rate=28091196.35 sqe/s, submitted_total=65385712, completed=65385456
+submit_rate_csv,0.100000,2809120,28091196.35,65385712,65385456
+submit_rate interval=0.100000 sec, submitted_delta=2882960, submit_rate=28829592.50 sqe/s, submitted_total=68268672, completed=68268416
+submit_rate_csv,0.100000,2882960,28829592.50,68268672,68268416
+submit_rate interval=0.100000 sec, submitted_delta=2811904, submit_rate=28119036.91 sqe/s, submitted_total=71080576, completed=71080320
+submit_rate_csv,0.100000,2811904,28119036.91,71080576,71080320
+submit_rate interval=0.100000 sec, submitted_delta=2884784, submit_rate=28847813.17 sqe/s, submitted_total=73965360, completed=73965264
+submit_rate_csv,0.100000,2884784,28847813.17,73965360,73965264
+submit_rate interval=0.100000 sec, submitted_delta=2803184, submit_rate=28031824.58 sqe/s, submitted_total=76768544, completed=76768384
+submit_rate_csv,0.100000,2803184,28031824.58,76768544,76768384
+submit_rate interval=0.100000 sec, submitted_delta=2716896, submit_rate=27168933.65 sqe/s, submitted_total=79485440, completed=79485200
+submit_rate_csv,0.100000,2716896,27168933.65,79485440,79485200
+submit_rate interval=0.100000 sec, submitted_delta=2751408, submit_rate=27514076.15 sqe/s, submitted_total=82236848, completed=82236592
+submit_rate_csv,0.100000,2751408,27514076.15,82236848,82236592
+submit_rate interval=0.100000 sec, submitted_delta=2864704, submit_rate=28647019.66 sqe/s, submitted_total=85101552, completed=85101424
+submit_rate_csv,0.100000,2864704,28647019.66,85101552,85101424
+submit_rate interval=0.100000 sec, submitted_delta=2842352, submit_rate=28423446.10 sqe/s, submitted_total=87943904, completed=87943712
+submit_rate_csv,0.100000,2842352,28423446.10,87943904,87943712
+submit_rate interval=0.100000 sec, submitted_delta=2783904, submit_rate=27839021.90 sqe/s, submitted_total=90727808, completed=90727584
+submit_rate_csv,0.100000,2783904,27839021.90,90727808,90727584
+submit_rate interval=0.100000 sec, submitted_delta=2773200, submit_rate=27731993.34 sqe/s, submitted_total=93501008, completed=93500752
+submit_rate_csv,0.100000,2773200,27731993.34,93501008,93500752
+submit_rate interval=0.100000 sec, submitted_delta=2699248, submit_rate=26992457.87 sqe/s, submitted_total=96200256, completed=96200064
+submit_rate_csv,0.100000,2699248,26992457.87,96200256,96200064
+submit_rate interval=0.100000 sec, submitted_delta=2841840, submit_rate=28418391.76 sqe/s, submitted_total=99042096, completed=99041840
+submit_rate_csv,0.100000,2841840,28418391.76,99042096,99041840
+done. submitted=100000000 completed=100000000 ticks=78448510
+elapsed=3.533615 sec, throughput=28299631.10 ops/s, max_backlog=256
+
+=== STDERR ===
+TIME_USER=3.53 TIME_SYS=3.52 TIME_ELAPSED=3.53 TIME_CPU=199%

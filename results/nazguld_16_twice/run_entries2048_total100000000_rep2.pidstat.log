@@ -1,0 +1,47 @@
+Linux 6.10.8nazgul+ (bb1) 	02/02/2026 	_x86_64_	(32 CPU)
+
+# Time        UID      TGID       TID    %usr %system  %guest   %wait    %CPU   CPU  Command
+04:41:37 PM     0      3201         -   99.01   99.01    0.00    0.00  198.02     0  tick_submit_bat
+04:41:37 PM     0         -      3201  100.00    0.00    0.00    0.00  100.00     0  |__tick_submit_bat
+04:41:37 PM     0         -      3202    0.00   99.01    0.00    0.00   99.01     2  |__iou-sqp-3201
+
+# Time        UID      TGID       TID    %usr %system  %guest   %wait    %CPU   CPU  Command
+04:41:38 PM     0      3201         -  100.00  100.00    0.00    0.00  200.00     0  tick_submit_bat
+04:41:38 PM     0         -      3201   99.00    0.00    0.00    0.00   99.00     0  |__tick_submit_bat
+04:41:38 PM     0         -      3202    0.00   99.00    0.00    0.00   99.00     2  |__iou-sqp-3201
+
+# Time        UID      TGID       TID    %usr %system  %guest   %wait    %CPU   CPU  Command
+04:41:39 PM     0      3201         -   99.00  100.00    0.00    0.00  199.00     0  tick_submit_bat
+04:41:39 PM     0         -      3201  100.00    0.00    0.00    0.00  100.00     0  |__tick_submit_bat
+04:41:39 PM     0         -      3202    0.00  100.00    0.00    0.00  100.00     2  |__iou-sqp-3201
+
+# Time        UID      TGID       TID    %usr %system  %guest   %wait    %CPU   CPU  Command
+04:41:40 PM     0      3201         -  100.00  100.00    0.00    0.00  200.00     0  tick_submit_bat
+04:41:40 PM     0         -      3201  100.00    0.00    0.00    0.00  100.00     0  |__tick_submit_bat
+04:41:40 PM     0         -      3202    0.00  100.00    0.00    0.00  100.00     2  |__iou-sqp-3201
+
+# Time        UID      TGID       TID    %usr %system  %guest   %wait    %CPU   CPU  Command
+04:41:41 PM     0      3201         -  100.00  100.00    0.00    0.00  200.00     0  tick_submit_bat
+04:41:41 PM     0         -      3201  100.00    0.00    0.00    0.00  100.00     0  |__tick_submit_bat
+04:41:41 PM     0         -      3202    0.00  100.00    0.00    0.00  100.00     2  |__iou-sqp-3201
+
+# Time        UID      TGID       TID    %usr %system  %guest   %wait    %CPU   CPU  Command
+04:41:42 PM     0      3201         -  100.00   99.00    0.00    0.00  199.00     0  tick_submit_bat
+04:41:42 PM     0         -      3201  100.00    0.00    0.00    0.00  100.00     0  |__tick_submit_bat
+04:41:42 PM     0         -      3202    0.00  100.00    0.00    0.00  100.00     2  |__iou-sqp-3201
+
+# Time        UID      TGID       TID    %usr %system  %guest   %wait    %CPU   CPU  Command
+04:41:43 PM     0      3201         -  100.00  100.00    0.00    0.00  200.00     0  tick_submit_bat
+04:41:43 PM     0         -      3201  100.00    0.00    0.00    0.00  100.00     0  |__tick_submit_bat
+04:41:43 PM     0         -      3202    0.00  100.00    0.00    1.00  100.00     2  |__iou-sqp-3201
+
+# Time        UID      TGID       TID    %usr %system  %guest   %wait    %CPU   CPU  Command
+04:41:44 PM     0      3201         -  100.00  101.00    0.00    0.00  201.00     0  tick_submit_bat
+04:41:44 PM     0         -      3201  100.00    0.00    0.00    0.00  100.00     0  |__tick_submit_bat
+04:41:44 PM     0         -      3202    0.00  100.00    0.00    0.00  100.00     2  |__iou-sqp-3201
+
+# Time        UID      TGID       TID    %usr %system  %guest   %wait    %CPU   CPU  Command
+04:41:45 PM     0      3201         -  100.00  100.00    0.00    0.00  200.00     0  tick_submit_bat
+04:41:45 PM     0         -      3201  100.00    0.00    0.00    0.00  100.00     0  |__tick_submit_bat
+04:41:45 PM     0         -      3202    0.00  100.00    0.00    0.00  100.00     2  |__iou-sqp-3201
+

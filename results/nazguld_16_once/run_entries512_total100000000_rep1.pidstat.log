@@ -1,0 +1,27 @@
+Linux 6.10.8nazgul+ (bb1) 	02/02/2026 	_x86_64_	(32 CPU)
+
+# Time        UID      TGID       TID    %usr %system  %guest   %wait    %CPU   CPU  Command
+04:44:53 PM     0      3394         -  100.00  100.00    0.00    0.00  200.00     0  tick_submit_bat
+04:44:53 PM     0         -      3394  100.00    0.00    0.00    0.00  100.00     0  |__tick_submit_bat
+04:44:53 PM     0         -      3395    0.00  100.00    0.00    0.00  100.00     2  |__iou-sqp-3394
+
+# Time        UID      TGID       TID    %usr %system  %guest   %wait    %CPU   CPU  Command
+04:44:54 PM     0      3394         -  100.00  100.00    0.00    0.00  200.00     0  tick_submit_bat
+04:44:54 PM     0         -      3394  100.00    0.00    0.00    0.00  100.00     0  |__tick_submit_bat
+04:44:54 PM     0         -      3395    0.00  100.00    0.00    0.00  100.00     2  |__iou-sqp-3394
+
+# Time        UID      TGID       TID    %usr %system  %guest   %wait    %CPU   CPU  Command
+04:44:55 PM     0      3394         -  100.00  100.00    0.00    0.00  200.00     0  tick_submit_bat
+04:44:55 PM     0         -      3394  100.00    0.00    0.00    0.00  100.00     0  |__tick_submit_bat
+04:44:55 PM     0         -      3395    0.00   99.00    0.00    0.00   99.00     2  |__iou-sqp-3394
+
+# Time        UID      TGID       TID    %usr %system  %guest   %wait    %CPU   CPU  Command
+04:44:56 PM     0      3394         -  100.00  100.00    0.00    0.00  200.00     0  tick_submit_bat
+04:44:56 PM     0         -      3394  100.00    0.00    0.00    0.00  100.00     0  |__tick_submit_bat
+04:44:56 PM     0         -      3395    0.00  100.00    0.00    0.00  100.00     2  |__iou-sqp-3394
+
+# Time        UID      TGID       TID    %usr %system  %guest   %wait    %CPU   CPU  Command
+04:44:57 PM     0      3394         -  100.00  100.00    0.00    0.00  200.00     0  tick_submit_bat
+04:44:57 PM     0         -      3394  100.00    0.00    0.00    0.00  100.00     0  |__tick_submit_bat
+04:44:57 PM     0         -      3395    0.00  100.00    0.00    0.00  100.00     2  |__iou-sqp-3394
+

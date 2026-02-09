@@ -1,0 +1,42 @@
+Linux 6.10.8nazgul+ (bb1) 	02/02/2026 	_x86_64_	(32 CPU)
+
+# Time        UID      TGID       TID    %usr %system  %guest   %wait    %CPU   CPU  Command
+11:14:42 PM     0      2580         -   80.00   49.00    0.00    0.00  129.00     0  tick_submit_bat
+11:14:42 PM     0         -      2580  100.00    0.00    0.00    0.00  100.00     0  |__tick_submit_bat
+11:14:42 PM     0         -      2581    0.00   28.00    0.00   70.00   28.00     2  |__iou-sqp-2580
+
+# Time        UID      TGID       TID    %usr %system  %guest   %wait    %CPU   CPU  Command
+11:14:43 PM     0      2580         -   82.00   47.00    0.00    0.00  129.00     0  tick_submit_bat
+11:14:43 PM     0         -      2580  100.00    0.00    0.00    0.00  100.00     0  |__tick_submit_bat
+11:14:43 PM     0         -      2581    0.00   29.00    0.00   69.00   29.00     2  |__iou-sqp-2580
+
+# Time        UID      TGID       TID    %usr %system  %guest   %wait    %CPU   CPU  Command
+11:14:44 PM     0      2580         -   81.00   48.00    0.00    0.00  129.00     0  tick_submit_bat
+11:14:44 PM     0         -      2580  100.00    0.00    0.00    0.00  100.00     0  |__tick_submit_bat
+11:14:44 PM     0         -      2581    0.00   30.00    0.00   69.00   30.00     2  |__iou-sqp-2580
+
+# Time        UID      TGID       TID    %usr %system  %guest   %wait    %CPU   CPU  Command
+11:14:45 PM     0      2580         -   82.00   47.00    0.00    0.00  129.00     0  tick_submit_bat
+11:14:45 PM     0         -      2580  100.00    0.00    0.00    0.00  100.00     0  |__tick_submit_bat
+11:14:45 PM     0         -      2581    0.00   28.00    0.00   69.00   28.00     2  |__iou-sqp-2580
+
+# Time        UID      TGID       TID    %usr %system  %guest   %wait    %CPU   CPU  Command
+11:14:46 PM     0      2580         -  103.00   90.00    0.00    0.00  193.00     0  tick_submit_bat
+11:14:46 PM     0         -      2580  100.00    0.00    0.00    0.00  100.00     0  |__tick_submit_bat
+11:14:46 PM     0         -      2581    0.00   94.00    0.00    7.00   94.00     2  |__iou-sqp-2580
+
+# Time        UID      TGID       TID    %usr %system  %guest   %wait    %CPU   CPU  Command
+11:14:47 PM     0      2580         -  102.00   98.00    0.00    0.00  200.00     0  tick_submit_bat
+11:14:47 PM     0         -      2580  100.00    0.00    0.00    0.00  100.00     0  |__tick_submit_bat
+11:14:47 PM     0         -      2581    0.00   99.00    0.00    0.00   99.00     2  |__iou-sqp-2580
+
+# Time        UID      TGID       TID    %usr %system  %guest   %wait    %CPU   CPU  Command
+11:14:48 PM     0      2580         -  102.00   98.00    0.00    0.00  200.00     0  tick_submit_bat
+11:14:48 PM     0         -      2580  100.00    0.00    0.00    0.00  100.00     0  |__tick_submit_bat
+11:14:48 PM     0         -      2581    0.00  100.00    0.00    0.00  100.00     2  |__iou-sqp-2580
+
+# Time        UID      TGID       TID    %usr %system  %guest   %wait    %CPU   CPU  Command
+11:14:49 PM     0      2580         -  101.00   99.00    0.00    0.00  200.00     0  tick_submit_bat
+11:14:49 PM     0         -      2580  100.00    0.00    0.00    0.00  100.00     0  |__tick_submit_bat
+11:14:49 PM     0         -      2581    0.00  100.00    0.00    0.00  100.00     2  |__iou-sqp-2580
+

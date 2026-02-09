@@ -1,0 +1,27 @@
+Linux 6.10.8 (bb1) 	02/02/2026 	_x86_64_	(32 CPU)
+
+# Time        UID      TGID       TID    %usr %system  %guest   %wait    %CPU   CPU  Command
+04:17:43 PM     0      4144         -  100.00  100.00    0.00    0.00  200.00     0  tick_submit_bat
+04:17:43 PM     0         -      4144  100.00    0.00    0.00    0.00  100.00     0  |__tick_submit_bat
+04:17:43 PM     0         -      4145    0.00  100.00    0.00    0.00  100.00     2  |__iou-sqp-4144
+
+# Time        UID      TGID       TID    %usr %system  %guest   %wait    %CPU   CPU  Command
+04:17:44 PM     0      4144         -   99.01   99.01    0.00    0.00  198.02     0  tick_submit_bat
+04:17:44 PM     0         -      4144   99.01    0.00    0.00    0.00   99.01     0  |__tick_submit_bat
+04:17:44 PM     0         -      4145    0.00   99.01    0.00    0.00   99.01     2  |__iou-sqp-4144
+
+# Time        UID      TGID       TID    %usr %system  %guest   %wait    %CPU   CPU  Command
+04:17:45 PM     0      4144         -  100.00  100.00    0.00    0.00  200.00     0  tick_submit_bat
+04:17:45 PM     0         -      4144  100.00    0.00    0.00    0.00  100.00     0  |__tick_submit_bat
+04:17:45 PM     0         -      4145    0.00  100.00    0.00    0.00  100.00     2  |__iou-sqp-4144
+
+# Time        UID      TGID       TID    %usr %system  %guest   %wait    %CPU   CPU  Command
+04:17:46 PM     0      4144         -  100.00  100.00    0.00    0.00  200.00     0  tick_submit_bat
+04:17:46 PM     0         -      4144  100.00    0.00    0.00    0.00  100.00     0  |__tick_submit_bat
+04:17:46 PM     0         -      4145    0.00  100.00    0.00    0.00  100.00     2  |__iou-sqp-4144
+
+# Time        UID      TGID       TID    %usr %system  %guest   %wait    %CPU   CPU  Command
+04:17:47 PM     0      4144         -  100.00  100.00    0.00    0.00  200.00     0  tick_submit_bat
+04:17:47 PM     0         -      4144  100.00    0.00    0.00    0.00  100.00     0  |__tick_submit_bat
+04:17:47 PM     0         -      4145    0.00  100.00    0.00    0.00  100.00     2  |__iou-sqp-4144
+
